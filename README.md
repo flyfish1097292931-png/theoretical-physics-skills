@@ -16,6 +16,10 @@
 | Leave a numerical result a collaborator can rerun | [Physics numerical evidence system](skills/physics-numerical-evidence-system/SKILL.md) |
 | Make sure a figure supports the claim in its caption | [Physics publication figures](skills/physics-publication-figures/SKILL.md) |
 | Trace the main claims of a draft back to their support | [Physics paper integrity gate](skills/physics-paper-integrity-gate/SKILL.md) |
+| Decide when a good approximation will miss the requested observable | [Approximation validity: pendulum period vs. phase](skills/physics-deep-research/SKILL.md) |
+| Borrow a solution from another field without borrowing the wrong interpretation | [Cross-field analogies: heat vs. probability](skills/scientific-discovery-governance/SKILL.md) |
+| Tell whether redefining an observable changes the question | [Observable definitions: signed vs. unsigned magnetization](skills/scientific-observable-governance/SKILL.md) |
+| Distinguish a drawing convention from a physical prediction | [Reading diagrams: one orbit, two axis scales](skills/physics-imageability-program/SKILL.md) |
 
 Open the relevant `SKILL.md` yourself or give it to your research agent as task context. Load only the checks that could change the scientific decision. No agent runtime is required, and none of the skills certifies a scientific claim.
 
@@ -28,7 +32,7 @@ python3 examples/oscillator/check.py
 python3 -B -m unittest discover -s tests -v
 ```
 
-The [worked research review](examples/oscillator/research-review.md) uses the same example to frame the question, check what a citation can support, specify a figure, and narrow an overstated manuscript claim.
+The [worked research review](examples/oscillator/research-review.md) uses the same example to frame the question, check what a citation can support, specify a figure, and narrow an overstated manuscript claim. The test command above also executes the examples printed in the approximation, cross-field analogy, observable, and diagram guides. Each example includes an inference that fails.
 
 ## Provenance and license
 

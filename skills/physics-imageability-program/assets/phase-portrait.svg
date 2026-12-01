@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="286" viewBox="0 0 680 286" role="img" aria-labelledby="title desc">
+  <title id="title">One oscillator orbit in two coordinate displays</title>
+  <desc id="desc">Left: x=q, y=p; a circle of radius one. Right: x=q, y=2p; an ellipse with vertical semiaxis two. A dot marks the same state, q=0 and p=-1, on both orbits.</desc>
+  <rect width="680" height="286" fill="#ffffff"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#20282d">
+    <g font-size="19" font-weight="600">
+      <text x="170" y="30">x = q,  y = p</text>
+      <text x="510" y="30">x = q,  y = 2p</text>
+    </g>
+    <g fill="none" stroke="#68747b" stroke-width="1.25">
+      <path d="M70 150h200m-100 -100v200 M410 150h200m-100 -100v200"/>
+      <path d="M214 146v8m-88 -8v8 M554 146v8m-88 -8v8"/>
+    </g>
+    <g fill="none" stroke="#006d78" stroke-width="3.5">
+      <circle cx="170" cy="150" r="44"/>
+      <ellipse cx="510" cy="150" rx="44" ry="88"/>
+    </g>
+    <g fill="#20282d" stroke="#fff" stroke-width="1.5">
+      <circle cx="170" cy="194" r="5"/>
+      <circle cx="510" cy="238" r="5"/>
+    </g>
+    <g font-size="15">
+      <text x="281" y="155">x</text><text x="621" y="155">x</text>
+      <text x="180" y="54">y</text><text x="520" y="54">y</text>
+      <text x="177" y="215" text-anchor="start">(0, −1)</text>
+      <text x="517" y="258" text-anchor="start">(0, −2)</text>
+      <text x="220" y="169">1</text><text x="560" y="169">1</text>
+    </g>
+  </g>
+</svg>
