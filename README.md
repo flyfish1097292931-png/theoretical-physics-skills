@@ -20,6 +20,10 @@
 | Borrow a solution from another field without borrowing the wrong interpretation | [Cross-field analogies: heat vs. probability](skills/scientific-discovery-governance/SKILL.md) |
 | Tell whether redefining an observable changes the question | [Observable definitions: signed vs. unsigned magnetization](skills/scientific-observable-governance/SKILL.md) |
 | Distinguish a drawing convention from a physical prediction | [Reading diagrams: one orbit, two axis scales](skills/physics-imageability-program/SKILL.md) |
+| Turn a calculation into a readable first draft | [paper-writing-harness](skills/paper-writing-harness/SKILL.md) |
+| Revise a paper when a claim changes scope | [research-paper-revision-workflows](skills/research-paper-revision-workflows/SKILL.md) |
+| Test a Wolfram formula against an independent calculation | [physics-executable-formula-library](skills/physics-executable-formula-library/SKILL.md) |
+| Recompute a research notebook from a fresh kernel | [mathematica-notebook-semantic-qa](skills/mathematica-notebook-semantic-qa/SKILL.md) |
 
 Open the relevant `SKILL.md` yourself or give it to your research agent as task context. Load only the checks that could change the scientific decision. No agent runtime is required, and none of the skills certifies a scientific claim.
 
@@ -33,6 +37,10 @@ python3 -B -m unittest discover -s tests -v
 ```
 
 The [worked research review](examples/oscillator/research-review.md) uses the same example to frame the question, check what a citation can support, specify a figure, and narrow an overstated manuscript claim. The test command above also executes the examples printed in the approximation, cross-field analogy, observable, and diagram guides. Each example includes an inference that fails.
+
+## From a calculation to a manuscript
+
+The four writing and Mathematica guides share an avoided-crossing example. Run `wolframscript -file examples/two-level/check.wl` for the independent formula test, or open [gap.nb](examples/two-level/gap.nb) in Mathematica and evaluate it from a fresh kernel. The Python suite above does not run the Wolfram examples.
 
 ## Provenance and license
 
